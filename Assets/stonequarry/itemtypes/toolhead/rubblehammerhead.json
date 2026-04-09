@@ -33,5 +33,11 @@
     "rotation": { "x": -80, "y": -90, "z": 0 },
     "origin": { "x": 0.5, "y": 0, "z": 0.5 },
     "scale": 0.8
+  },
+  attributes: {
+    onTongTransform: {
+      translation: { x: -0.77, y: -0.8, z: -0.558 },
+      rotation: { x: 21, y: 10, z: 75 }
+    }
   }
 }
