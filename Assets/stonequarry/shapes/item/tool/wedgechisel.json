@@ -9,7 +9,7 @@
 	},
 	"textures": {
 		"metal": "game:block/metal/ingot/copper",
-		"wood": "game:item/tool/material/handle"
+		"wood": "game:item/tool/handle"
 	},
 	"elements": [
 		{
