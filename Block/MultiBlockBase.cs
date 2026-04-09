@@ -39,9 +39,9 @@ namespace StoneQuarry
             return OnGettingBroken(player, coreBlockSel, itemslot, remainingResistance, dt, counter);
         }
 
-        public virtual bool MBDoParticalSelection(IWorldAccessor world, BlockPos pos, Vec3i offset)
+        public virtual bool MBDoPartialSelection(IWorldAccessor world, BlockPos pos, Vec3i offset)
         {
-            return DoParticalSelection(world, pos + offset.AsBlockPos);
+            return DoPartialSelection(world, pos + offset.AsBlockPos);
         }
 
         public virtual WorldInteraction[] MBGetPlacedBlockInteractionHelp(IWorldAccessor world, BlockSelection blockSel, IPlayer forPlayer, Vec3i offset)

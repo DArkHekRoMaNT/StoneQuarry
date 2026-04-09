@@ -6,8 +6,8 @@
   "textureWidth": 16,
   "textureHeight": 8,
   "textures": {
-    "metal": "game:item/tool/material/iron",
-    "wood": "game:item/tool/material/wood"
+    "metal": "game:block/metal/ingot/iron",
+    "wood": "game:block/wood/debarked/oak"
   },
   "elements": [
     {
